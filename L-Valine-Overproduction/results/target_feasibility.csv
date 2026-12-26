@@ -1,0 +1,3 @@
+Strain,Status,Growth,Valine_secretion,Glucose_uptake
+Wild type,optimal,0.9068959284334294,0.17,10.0
+Delta lpd + Delta tpiA,optimal,0.8076822159599869,0.17,10.0

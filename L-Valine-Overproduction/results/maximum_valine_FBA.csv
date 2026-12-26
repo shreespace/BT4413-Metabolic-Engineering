@@ -1,0 +1,3 @@
+Strain,Status,Growth,Maximum_valine
+Wild type,optimal,0.35,6.361481789402133
+Delta lpd + Delta tpiA,optimal,0.35,6.066307418749999

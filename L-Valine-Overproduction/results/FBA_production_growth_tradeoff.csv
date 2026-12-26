@@ -1,0 +1,11 @@
+Strain,Valine_target,Status,Growth
+Wild type,0.17,optimal,0.9068959284334294
+Wild type,0.25,optimal,0.8998125559077664
+Wild type,0.5,optimal,0.8776770167650694
+Wild type,0.75,optimal,0.8555414776223699
+Wild type,1.0,optimal,0.8334059384796748
+Delta lpd + Delta tpiA,0.17,optimal,0.8076822159599869
+Delta lpd + Delta tpiA,0.25,optimal,0.8060577817705095
+Delta lpd + Delta tpiA,0.5,optimal,0.8009814249283858
+Delta lpd + Delta tpiA,0.75,optimal,0.7959050680862663
+Delta lpd + Delta tpiA,1.0,optimal,0.7859961391453512
